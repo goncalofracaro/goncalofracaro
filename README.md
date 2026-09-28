@@ -1,14 +1,33 @@
-Hi 👋 My name is Gonçalo
-========================
+<h1 data-importer="text" align="left">Hi 👋 My name is Gonçalo Fracaro</h1>
 
-* 🌍  I'm based in I live in Curitiba and i have 21 years old. I'm studying Cyber Security.
-* ✉️  You can contact me at [gfracaro2@gmail.com](mailto:gfracaro2@gmail.com)
-* 🧠  I'm currently learning NetWorks,Servers,Cloud Computing,Python and Pentesting 
+###
 
-<p align="left">
-<a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" alt="PHP" title="PHP" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a>
-</p>
+<p data-importer="text" align="left"></p>
 
-### Socials
+###
 
-<p align="left"> <a href="https://www.linkedin.com/in/gonçalo-fracaro-ab63372b7" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
+<h2 data-importer="text" align="left">About me</h2>
+
+###
+
+<p data-importer="text" align="left">Olá! Eu sou Gonçalo Fracaro 👋<br><br>🔐 Cybersecurity Student | Ethical Hacking | Pentest<br><br>Sou estudante de Segurança Cibernética, interessado em segurança ofensiva, análise de vulnerabilidades e proteção de sistemas e redes.<br><br>Atualmente, estou desenvolvendo minhas habilidades por meio de estudos, laboratórios práticos e projetos relacionados à segurança da informação.<br><br>🎯 Áreas de interesse<br>Penetration Testing (Pentest)<br>Ethical Hacking<br>Network Security<br>Vulnerability Assessment<br><br>🛠️ Tecnologias e ferramentas<br><br>Sistemas: Kali Linux, Windows<br><br>Pentest: Nmap, Burp Suite, Metasploit<br><br>Análise de redes: Wireshark<br><br>Programação: Python<br><br>Virtualização: VirtualBox<br><br>📚 Atualmente estudando<br><br>Testes de intrusão em ambientes controlados<br><br>Segurança de redes e servidores Linux<br><br>Análise e exploração de vulnerabilidades<br><br>Metodologias de segurança ofensiva<br><br>🧪 Laboratórios e projetos<br><br>Configuração de ambientes de pentest com máquinas virtuais<br><br>Análise de tráfego de rede com Wireshark<br><br>Varredura de portas e serviços com Nmap<br><br>Laboratórios de segurança web<br><br>📫 Contato<br>Email: gfracaro2@gmail.com</p>
+
+###
+
+<h2 data-importer="text" align="left">🛠️ Tools and tecnologies</h2>
+
+###
+
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="40" alt="arduino logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
+  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=linux&logoColor=white" alt="Nmap"/>
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit"/>
+</div>
+
+###
